@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="utf-8">
+    <title>圖片展示</title>   
+    <style>
+        /* 1. 大圖顯示區 (預設隱藏) */
+        body {
+            margin: 0;
+            font-family: sans-serif;
+            text-align: center;
+            background-image: url("Screenshot_20250813-194438~2.jpg");
+            background-color: #000000; /* 溫暖的米色 */
+            background-repeat: no-repeat; /* 關鍵：防止圖片在螢幕太大時重複出現 */
+            background-position: center;  /* 關鍵：讓圖片永遠置中 */
+            background-attachment: fixed; /* 選填：捲動網頁時背景固定不動，很有質感 */
+        }
+        .footer-banner{
+            background-color: #0a0a0a;
+            padding: 40px 0;
+            width: 100%;
+            bottom: 0; 
+            left: 0;
+        }
+        h1{
+            color: #fff;
+            
+        }
+        h2 {
+            margin: 0;
+            color: #ffffff;
+        }
+        h4{
+            margin: 0;
+            color: #ffffff;
+        }
+        /* 2. 小圖並排容器 */
+        .gallery {
+            display: flex;
+            gap: 10px;
+            justify-content: center;
+        }
+        .gallery img {
+            width: 200px;
+            height: 180px;
+            object-fit: cover;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+        .gallery img:hover {
+            opacity: 0.7;
+        }
+        .gallery2 {
+            display: flex;
+            gap: 10px;
+            justify-content: center;
+        }
+        .gallery2 img {
+            width: 400px;
+            height: 500px;
+        }
+        .btn-subscribe {
+            display: inline-block;
+            padding: 15px 40px;
+            font-size: 20px;
+            font-weight: bold;
+            color: white;
+            background-color: #f839ff/* YouTube 紅色 */
+            text-decoration: none;     /* 去掉超連結底線 */
+            border-radius: 50px;       /* 圓角按鈕 */
+            border: none;
+            cursor: pointer;           /* 滑鼠移上去變手指 */
+            transition: transform 0.2s, background-color 0.2s; /* 動畫效果 */
+            box-shadow: 0 4px 15px rgba(255, 0, 0, 0.3);
+        }
+
+        /* 滑鼠移上去的效果 */
+        .btn-subscribe:hover {
+            background-color: #cc0000 !important;
+            border-color: #cc0000;
+            color: rgb(255, 255, 255);
+            transform: scale(1.05);    /* 稍微變大一點 */
+        }
+
+        /* 按下去的效果 */
+        .btn-subscribe:active {
+            transform: scale(0.95);    /* 按下去縮小一點，更有真實感 */
+        }
+        .gallery3 {
+            display: flex;
+            gap: 10px;
+            justify-content: center;
+        }
+        .gallery3 img {
+            width: 360px;
+            height: 180px;
+            object-fit: cover;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+        .gallery3 img:hover {
+            opacity: 0.7;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>character</h1>
+
+    <div class="gallery">
+        <img src="sticker-專心工作-transparent.png" onclick="location.href='galow4.html';">
+        <img src="Screenshot_20260423-162539~2.jpg" onclick="location.href='galow5.html';">
+        <img src="Screenshot_20250824-104822.jpg" onclick="location.href='galow6.html';">
+    </div>
+    <h1>銀守玲奈</h1>
+    <h4>白石伊夜的女友，在白石靜說明哥哥要玲奈陪她後[白石靜騙她的]，開始對白石靜做出一堆平常白石伊夜沒看過的舉動</h4> 
+    <div class="gallery2">
+        <img src="sticker-帥氣收劍-removebg-preview.png"onclick="showImage(this.src)">
+    </div>
+  
+    <div class="gallery3">
+        <img src="mqdefault_6sgif.webp">
+        <img src="mqdefault_6sgif2.webp">
+
+
+    </div>
+    <button class="btn-subscribe" style="background-color: #333;" onclick="location.href='index.html'">
+        back to menu
+    </button>
+    <div class="footer-banner">
+        <h2>make by galow_galow</h2>
+    </div>
+</body>
+</html>
